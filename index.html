@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rakesh Gupta - B.Tech Computer Science student and aspiring software developer.">
+<title>Rakesh Gupta | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100e18;
+    color: #f5f2fa;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #302a3c;
+}
+
+.logo {
+    color: #ff9b54;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd6e8;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff9b54;
+}
+
+.hero {
+    padding: 100px 0 85px;
+}
+
+.tag {
+    color: #ff9b54;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #ff9b54;
+}
+
+.hero p {
+    color: #b9b1c7;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #ff9b54;
+    color: #17111e;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.button.secondary {
+    background: transparent;
+    color: #ff9b54;
+    border: 1px solid #ff9b54;
+}
+
+section {
+    padding: 55px 0;
+    border-top: 1px solid #302a3c;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: #ff9b54;
+}
+
+.about-text {
+    color: #c2bacd;
+    max-width: 800px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #211b2b;
+    border: 1px solid #493953;
+    color: #ffb47e;
+    padding: 9px 17px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #1b1724;
+    border: 1px solid #393044;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #ffad70;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c2bacd;
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #ff9b54;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #393044;
+}
+
+th {
+    color: #ffad70;
+}
+
+td {
+    color: #c2bacd;
+}
+
+.contact a {
+    color: #ff9b54;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #91889d;
+    border-top: 1px solid #302a3c;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+    <div class="logo">RG.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="tag">B.Tech CSE Student</div>
+    <h1>Hi, I'm <span>Rakesh Gupta.</span></h1>
+    <p>
+        Computer Science student at K.R. Mangalam University,
+        exploring software development, programming and
+        technology through practical projects.
+    </p>
+    <a class="button" href="#projects">Explore My Work</a>
+    <a class="button secondary"
+       href="https://github.com/Rakesh040908">
+       GitHub Profile
+    </a>
+</header>
+
+<section id="about">
+    <h2 class="section-title">01. <span>About Me</span></h2>
+    <p class="about-text">
+        I am a B.Tech Computer Science and Engineering student
+        at K.R. Mangalam University. I am building my foundation
+        in Python programming, web development and software
+        engineering. My goal is to become a skilled software
+        developer by learning through practical projects,
+        consistent coding and collaboration.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">02. <span>Technical Skills</span></h2>
+    <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Git</span>
+        <span class="skill">GitHub</span>
+        <span class="skill">SQL</span>
+        <span class="skill">Linux / Bash</span>
+        <span class="skill">VS Code</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">03. <span>Featured Projects</span></h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>CampusConnect</h3>
+            <p>
+                A college community platform concept connecting
+                students and organisers through events,
+                registrations and campus activities.
+            </p>
+            <p><strong>Tech:</strong> HTML, CSS, JavaScript, Supabase</p>
+            <a href="https://github.com/Rakesh040908">
+                GitHub Profile →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Personal Expense Tracker</h3>
+            <p>
+                A Python project for recording income and expenses,
+                organising categories and tracking budgets
+                using file storage.
+            </p>
+            <p><strong>Tech:</strong> Python, CSV, OOP</p>
+            <a href="https://github.com/Rakesh040908">
+                GitHub Profile →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>MÉRA Coffee & Kitchen</h3>
+            <p>
+                A clean and minimal cafe website created to
+                practise webpage structure, layouts and styling.
+            </p>
+            <p><strong>Tech:</strong> HTML, CSS, Flexbox, Grid</p>
+            <a href="https://github.com/Rakesh040908">
+                GitHub Profile →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>CSE103 Lab Repository</h3>
+            <p>
+                Academic lab work covering Git workflows,
+                repository organisation, documentation
+                and command-line practice.
+            </p>
+            <p><strong>Tech:</strong> Git, GitHub, Bash, Markdown</p>
+            <a href="https://github.com/Rakesh040908/cse103-lab-LAB3">
+                View Repository →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">04. <span>Learning Progress</span></h2>
+    <table>
+        <tr>
+            <th>Platform</th>
+            <th>Focus Area</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>HackerRank</td>
+            <td>Python Programming</td>
+            <td>Learning</td>
+        </tr>
+        <tr>
+            <td>LeetCode</td>
+            <td>Problem Solving</td>
+            <td>Practising</td>
+        </tr>
+        <tr>
+            <td>freeCodeCamp</td>
+            <td>Responsive Web Design</td>
+            <td>Learning</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2 class="section-title">05. <span>My Learning Roadmap</span></h2>
+    <p class="about-text">
+        My six-semester roadmap focuses on programming
+        fundamentals, databases, software development and
+        full-stack engineering.
+    </p>
+    <br>
+    <a class="button"
+       href="LEARNING_ROADMAP.md">
+       View Learning Roadmap
+    </a>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">06. <span>Get In Touch</span></h2>
+    <p>GitHub:
+        <a href="https://github.com/Rakesh040908">
+            github.com/Rakesh040908
+        </a>
+    </p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/rakesh-gupta-0128a0309/">
+            View LinkedIn Profile
+        </a>
+    </p>
+    <p>Email: Add your college email address here.</p>
+</section>
+
+<footer>
+    Designed and developed by Rakesh Gupta |
+    Built with HTML & CSS
+</footer>
+
+</div>
+</body>
+</html>

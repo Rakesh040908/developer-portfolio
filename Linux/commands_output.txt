@@ -1,0 +1,74 @@
+========== HOME DIRECTORY CONTENTS ==========
+total 18537
+drwxr-xr-x 1 rakes 197611        0 Nov 27 19:22 ./
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:16 ../
+-rw-r--r-- 1 rakes 197611    10366 Dec  4 22:02 .bash_history
+drwxr-xr-x 1 rakes 197611        0 Nov  4 11:44 .copilot/
+drwxr-xr-x 1 rakes 197611        0 Nov 25 18:34 .dbclient/
+drwxr-xr-x 1 rakes 197611        0 Nov 19 20:41 .gemini/
+-rw-r--r-- 1 rakes 197611       86 Nov 19 22:19 .gitconfig
+drwxr-xr-x 1 rakes 197611        0 Oct 29 10:04 .idlerc/
+-rw-r--r-- 1 rakes 197611       26 Nov 22 23:14 .lesshst
+drwxr-xr-x 1 rakes 197611        0 Sep  7 10:08 .local/
+lrwxrwxrwx 1 rakes 197611       48 Nov 25 18:36 .mysqlsh-gui -> /c/Users/rakes/AppData/Roaming/MySQL/mysqlsh-gui/
+-rw-r--r-- 1 rakes 197611     1212 Nov 22 23:17 .viminfo
+drwxr-xr-x 1 rakes 197611        0 Oct 17 19:18 .vscode/
+drwxr-xr-x 1 rakes 197611        0 Sep  2 11:23 .vscode-shared/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:16 AppData/
+lrwxrwxrwx 1 rakes 197611       30 Aug 15 17:16 Application Data -> /c/Users/rakes/AppData/Roaming/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:17 Contacts/
+lrwxrwxrwx 1 rakes 197611       58 Aug 15 17:16 Cookies -> /c/Users/rakes/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 rakes 197611        0 Aug 16 15:48 Documents/
+drwxr-xr-x 1 rakes 197611        0 Dec  3 21:51 Downloads/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:17 Favorites/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:17 Links/
+lrwxrwxrwx 1 rakes 197611       28 Aug 15 17:16 Local Settings -> /c/Users/rakes/AppData/Local/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:17 Music/
+lrwxrwxrwx 1 rakes 197611       24 Aug 15 17:16 My Documents -> /c/Users/rakes/Documents/
+-rw-r--r-- 1 rakes 197611 15204352 Dec  3 16:16 NTUSER.DAT
+-rw-r--r-- 1 rakes 197611    73728 Aug 20 17:41 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TM.blf
+-rw-r--r-- 1 rakes 197611     4096 Dec  3 16:16 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TM.blf.cnpf
+-rw-r--r-- 1 rakes 197611   561152 Aug 20 17:41 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 rakes 197611     4096 Dec  3 16:16 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TMContainer00000000000000000001.regtrans-ms.cnpf
+-rw-r--r-- 1 rakes 197611   561152 Aug 20 17:41 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 rakes 197611     4096 Dec  3 16:16 NTUSER.DAT{632a8664-226f-11f1-bb80-44f79f21c3a2}.TMContainer00000000000000000002.regtrans-ms.cnpf
+lrwxrwxrwx 1 rakes 197611       66 Aug 15 17:16 NetHood -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 rakes 197611        0 Dec  3 16:17 OneDrive/
+lrwxrwxrwx 1 rakes 197611       66 Aug 15 17:16 PrintHood -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 rakes 197611       55 Aug 15 17:16 Recent -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 rakes 197611        0 Aug 15 17:17 Saved Games/
+drwxr-xr-x 1 rakes 197611        0 Aug 16 15:45 Searches/
+lrwxrwxrwx 1 rakes 197611       55 Aug 15 17:16 SendTo -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 rakes 197611       59 Aug 15 17:16 Start Menu -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 rakes 197611       58 Aug 15 17:16 Templates -> /c/Users/rakes/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 rakes 197611        0 Aug 17 11:30 Videos/
+-rw-r--r-- 1 rakes 197611   169493 Nov 27 19:22 battery-report.html
+drwxr-xr-x 1 rakes 197611        0 Oct 30 23:41 cse103_backups/
+drwxr-xr-x 1 rakes 197611        0 Oct 30 22:48 cse103_lab/
+-rw-r--r-- 1 rakes 197611   196608 Aug 15 17:16 ntuser.dat.LOG1
+-rw-r--r-- 1 rakes 197611  2097152 Aug 15 17:16 ntuser.dat.LOG2
+-rw-r--r-- 1 rakes 197611       20 Aug 15 17:16 ntuser.ini
+-rw-r--r-- 1 rakes 197611      320 Nov  4 10:22 opps.py
+-rwxr-xr-x 1 rakes 197611      583 Oct 31 10:27 script6_health.sh*
+-rw-r--r-- 1 rakes 197611     1589 Oct 31 10:32 script6_sysreport.sh
+-rw-r--r-- 1 rakes 197611      766 Oct 31 10:49 system_report.txt
+
+========== RUNNING PROCESSES ==========
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      709     548     709      14624  pty0      197611 22:23:12 /usr/bin/ps
+      547       1     547      27880  ?         197611 22:02:58 /usr/bin/mintty
+      548     547     548      23812  pty0      197611 22:02:58 /usr/bin/bash
+
+========== DISK USAGE ==========
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  455G  113G  342G  25% /
+
+========== MEMORY USAGE ==========
+
+
+TotalVisibleMemorySize : 8065744
+FreePhysicalMemory     : 1041060
+
+
+
+FreePhysicalMemory : 895816 KB

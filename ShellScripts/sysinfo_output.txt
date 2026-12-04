@@ -1,0 +1,34 @@
+==================================
+      SYSTEM INFORMATION REPORT
+==================================
+Name: Rakesh Gupta
+Roll Number: 2601010088
+Date: Fri Dec  4 22:39:29 IST 2026
+
+CPU INFORMATION
+CPU Model:
+model name	: 13th Gen Intel(R) Core(TM) i5-1334U
+Number of CPU Cores:
+12
+
+MEMORY INFORMATION
+
+
+TotalVisibleMemorySize : 8065744
+FreePhysicalMemory     : 1061652
+
+
+
+
+TOP 3 PROCESSES BY CPU USAGE
+
+ProcessName    Id         CPU
+-----------    --         ---
+msedge      14920  2580.53125
+msedge      22872 2386.515625
+msedge      19504  1954.15625
+
+
+
+Report generated successfully.
+==================================
